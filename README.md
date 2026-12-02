@@ -1,12 +1,7 @@
 # Clément Chamalet
 
 Engineering student at Centrale Lille (MEng) and SKEMA Business School (MiM), following a top-tier prep school track (CPGE).
-
-## Core Technical Stack
-
-* Hardware, Silicon & Embedded Systems: Microelectronics, circuit design, sensors, control theory, signal processing
-* AI, Modeling & Software: Machine Learning, algorithmics, physical simulation, software engineering (Python, C++, SQL)
-* Management & Tech Strategy: Project management, corporate finance, accounting, business law
+My interests span microelectronics, embedded systems, signal processing, machine learning and physical simulation.
 
 ## Main Project
 
@@ -23,6 +18,8 @@ Engineering student at Centrale Lille (MEng) and SKEMA Business School (MiM), fo
 * [substack-to-insta](https://github.com/clementchamalet/substack-to-insta): CLI that turns Substack articles into Instagram carousel slides
 
 ## Contact
+
+Website: [clementchamalet.com](https://clementchamalet.com)
 
 LinkedIn: [linkedin.com/in/clementchamalet](https://www.linkedin.com/in/clementchamalet)
 
