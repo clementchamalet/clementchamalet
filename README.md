@@ -20,6 +20,9 @@ My interests span microelectronics, embedded systems, signal processing, machine
 ## Contact
 
 Website: [clementchamalet.com](https://clementchamalet.com)
+
 LinkedIn: [linkedin.com/in/clementchamalet](https://www.linkedin.com/in/clementchamalet)
+
 Hugging Face: [huggingface.co/clementchamalet](https://huggingface.co/clementchamalet)
+
 ORCID: [0009-0002-5539-0248](https://orcid.org/0009-0002-5539-0248)
