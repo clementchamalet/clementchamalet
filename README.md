@@ -8,10 +8,15 @@ My interests span microelectronics, embedded systems, signal processing, machine
 * [sky130-verify](https://github.com/clementchamalet/sky130-verify): Command-line Magic DRC and Netgen LVS verification for Sky130A cells, with provenance reports and badges ([DOI](https://doi.org/10.5281/zenodo.23052997)).
 * [Sky130A verification dataset](https://huggingface.co/datasets/clementchamalet/sky130a-layout-verification-pex): 3,005 verified Sky130A cells, with a post-layout parasitic extraction benchmark ([DOI](https://doi.org/10.5281/zenodo.23040975))
 
+## Hardware
+
+* [tinyml-coprocessor](https://github.com/clementchamalet/tinyml-coprocessor): INT8 TinyML coprocessor, from a quantized model to bit-exact RTL, a hardened Sky130 ASIC layout and an FPGA demo driven by an ESP32
+
 ## Personal Side Projects
 
 * [agent-chat-bridge](https://github.com/clementchamalet/agent-chat-bridge): Control coding agents from private WhatsApp and Telegram chats on macOS
 * [asset-correlation-tool](https://github.com/clementchamalet/asset-correlation-tool): Advanced correlation analysis for financial markets (Pearson, Spearman, Partial, Rolling)
+* [darktable-mcp](https://github.com/clementchamalet/darktable-mcp): MCP server that lets an AI agent edit photos with darktable in the style of your reference photos
 * [photo-trier](https://github.com/clementchamalet/photo-trier): Minimalist macOS desktop app to sort photos and videos with keyboard shortcuts
 * [music-downloader](https://github.com/clementchamalet/music-downloader): Command-line tool to download, clean metadata, and organize music libraries
 * [substack-to-insta](https://github.com/clementchamalet/substack-to-insta): CLI that turns Substack articles into Instagram carousel slides
