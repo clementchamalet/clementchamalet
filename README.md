@@ -14,7 +14,6 @@ My interests span microelectronics, embedded systems, signal processing, machine
 * [asset-correlation-tool](https://github.com/clementchamalet/asset-correlation-tool): Advanced correlation analysis for financial markets (Pearson, Spearman, Partial, Rolling)
 * [photo-trier](https://github.com/clementchamalet/photo-trier): Minimalist macOS desktop app to sort photos and videos with keyboard shortcuts
 * [music-downloader](https://github.com/clementchamalet/music-downloader): Command-line tool to download, clean metadata, and organize music libraries
-* [doctomatique](https://github.com/clementchamalet/doctomatique): PHP/MySQL web application for medical appointment management
 * [substack-to-insta](https://github.com/clementchamalet/substack-to-insta): CLI that turns Substack articles into Instagram carousel slides
 
 ## Contact
