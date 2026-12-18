@@ -5,7 +5,7 @@ My interests span microelectronics, embedded systems, signal processing, machine
 
 ## Main Project
 
-* [lm-weights-optimizer-traces](https://github.com/clementchamalet/lm-weights-optimizer-traces): Checking the documented training schedule of language models from their embedding rows. Audits the weight decay and learning-rate schedule documented for seven public language models, including Pythia, OLMo, Phi-1.5 and DeepSeek, against their released weights ([preprint](https://doi.org/10.5281/zenodo.24902568), [code and weights](https://doi.org/10.5281/zenodo.24902640))
+* [lm-training-audit](https://github.com/clementchamalet/lm-training-audit): Command-line tool that reads, from the released weights of a language model, how much weight decay it received, and checks it against the documented training recipe ([preprint](https://doi.org/10.5281/zenodo.24902568))
 * [sky130-verify](https://github.com/clementchamalet/sky130-verify): Command-line Magic DRC and Netgen LVS verification for Sky130A cells, with provenance reports and badges ([DOI](https://doi.org/10.5281/zenodo.23052997)).
 * [Sky130A verification dataset](https://huggingface.co/datasets/clementchamalet/sky130a-layout-verification-pex): 3,005 verified Sky130A cells, with a post-layout parasitic extraction benchmark ([DOI](https://doi.org/10.5281/zenodo.23040975))
 * [tinyml-coprocessor](https://github.com/clementchamalet/tinyml-coprocessor): INT8 TinyML coprocessor, from a quantized model to bit-exact RTL, a hardened Sky130 ASIC layout and an FPGA demo driven by an ESP32
