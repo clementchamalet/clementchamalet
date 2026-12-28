@@ -12,7 +12,7 @@ My interests span microelectronics, embedded systems, signal processing, machine
 
 ## Personal Side Projects
 
-* [liseuse](https://github.com/clementchamalet/liseuse): Minimalist reading software for the Kobo Clara BW e-reader, written in Go
+* [kobo-reader](https://github.com/clementchamalet/kobo-reader): Minimalist reading software for the Kobo Clara BW e-reader, written in Go
 * [agent-chat-bridge](https://github.com/clementchamalet/agent-chat-bridge): Control coding agents from private WhatsApp and Telegram chats on macOS
 * [asset-correlation-tool](https://github.com/clementchamalet/asset-correlation-tool): Advanced correlation analysis for financial markets (Pearson, Spearman, Partial, Rolling)
 * [darktable-mcp](https://github.com/clementchamalet/darktable-mcp): MCP server that lets an AI agent edit photos with darktable in the style of your reference photos
