@@ -3,7 +3,7 @@
 Engineering student at Centrale Lille (MEng) and SKEMA Business School (MiM), following a top-tier prep school track (CPGE).
 My interests span microelectronics, embedded systems, signal processing, machine learning and physical simulation.
 
-## Main Project
+## Main Projects
 
 * [lm-training-audit](https://github.com/clementchamalet/lm-training-audit): Command-line tool that reads, from the released weights of a language model, how much weight decay it received, and checks it against the documented training recipe ([preprint](https://doi.org/10.5281/zenodo.24902568))
 * [sky130-verify](https://github.com/clementchamalet/sky130-verify): Command-line Magic DRC and Netgen LVS verification for Sky130A cells, with provenance reports and badges ([DOI](https://doi.org/10.5281/zenodo.23052997)).
@@ -14,7 +14,7 @@ My interests span microelectronics, embedded systems, signal processing, machine
 
 * [kobo-reader](https://github.com/clementchamalet/kobo-reader): Minimalist reading software for the Kobo Clara BW e-reader, written in Go
 * [agent-chat-bridge](https://github.com/clementchamalet/agent-chat-bridge): Control coding agents from private WhatsApp and Telegram chats on macOS
-* [asset-correlation-tool](https://github.com/clementchamalet/asset-correlation-tool): Advanced correlation analysis for financial markets (Pearson, Spearman, Partial, Rolling)
+* [asset-correlation-tool](https://github.com/clementchamalet/asset-correlation-tool): Command-line correlation analysis of financial price series (Pearson, Spearman, Kendall, partial, rolling)
 * [darktable-mcp](https://github.com/clementchamalet/darktable-mcp): MCP server that lets an AI agent edit photos with darktable in the style of your reference photos
 * [photo-trier](https://github.com/clementchamalet/photo-trier): Minimalist macOS desktop app to sort photos and videos with keyboard shortcuts
 * [music-downloader](https://github.com/clementchamalet/music-downloader): Command-line tool to download, clean metadata, and organize music libraries
